@@ -25,6 +25,12 @@ claude plugin marketplace add royalkitsune/claude-skills-replit
 claude plugin install replit@claude-skills-replit
 ```
 
+To pin a release (recommended: releases are immutable, so a pinned version can never change under you):
+
+```
+/plugin marketplace add royalkitsune/claude-skills-replit#v1.0.0
+```
+
 Then run a skill by name, for example `/replit:ship`, or just describe the task and Claude will pick it up.
 
 To use a skill in Claude.ai instead of Claude Code, upload the skill's folder from `plugins/replit/skills/` as a custom skill.
@@ -44,6 +50,10 @@ plugins/replit/skills/<skill>/SKILL.md
 ## Related
 
 Each skill group is its own repo so you install only what you want: [dev](https://github.com/royalkitsune/claude-skills-dev), [replit](https://github.com/royalkitsune/claude-skills-replit), [personal](https://github.com/royalkitsune/claude-skills-personal), [jobhunt](https://github.com/royalkitsune/claude-skills-jobhunt).
+
+## Security
+
+See [SECURITY.md](SECURITY.md). Report security problems privately through **Security > Report a vulnerability**, not in a public issue.
 
 ## License
 
