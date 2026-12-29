@@ -9,7 +9,7 @@
       "name": "replit",
       "source": "./plugins/replit",
       "description": "Skills for shipping and running apps on Replit with Claude Code.",
-      "version": "1.0.0"
+      "version": "1.0.1"
     }
   ]
 }
